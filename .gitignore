@@ -1,0 +1,13 @@
+
+# Node dependencies
+node_modules/
+
+# Transpiled output
+dist/
+
+# Environment variables
+.env
+
+# Lockfiles
+package-lock.json
+yarn.lock
