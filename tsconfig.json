@@ -16,6 +16,7 @@
     /* Allow default imports from CommonJS */
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
+    "allowImportingTsExtensions": true,
 
     /* Strictness & safety */
     "strict": true,
